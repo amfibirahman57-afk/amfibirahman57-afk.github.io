@@ -1583,7 +1583,7 @@ function isPaused(){return document.hidden||['pauseOv','dlgOv','overOv','lvlOv',
 /* ---- Savaş ---- */
 function renderBattle(full){
   if(M!=='macera'||!A)return;
-  if(full){$('bScene').innerHTML=sceneSvg(A.e.world);$('bHero').innerHTML=heroSvg();$('bEnemy').innerHTML=monsterSvg(A.e);$('bEnemy').classList.toggle('boss',!!A.e.boss);$('bEname').textContent=A.e.ad;$('bEnemy').style.opacity=1;$('bEnemy').style.transform=''}
+  if(full){$('bScene').innerHTML=sceneSvg(A.e.world);$('bHero').innerHTML=heroSvg();$('bEnemy').innerHTML=monsterSvg(A.e);$('bEnemy').classList.toggle('boss',!!A.e.boss);$('bEname').textContent=A.e.ad;$('bEnemy').style.opacity=1;$('bEnemy').style.transform='';try{$('bEnemy').getAnimations().forEach(a=>{if(!(window.CSSAnimation&&a instanceof CSSAnimation))a.cancel()})}catch(_){}}
   $('bHfill').style.width=Math.max(0,A.hhp/A.hmax*100)+'%';$('bHtxt').textContent=Math.max(0,Math.ceil(A.hhp))+' / '+A.hmax;
   $('bEfill').style.width=Math.max(0,A.ehp/A.emax*100)+'%';$('bEtxt').textContent=Math.max(0,Math.ceil(A.ehp))+' / '+A.emax;
   const bc=$('bCount');bc.innerHTML=`<b>${A.cnt}</b><small>hamle</small>`;bc.classList.toggle('warn',A.cnt<=1);
