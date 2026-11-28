@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.rimyu.bloxmaster",
-        "sha256_cert_fingerprints": ["98:DA:A5:B6:17:D6:E0:6D:1F:0C:37:FC:29:F4:E4:90:AE:2E:86:43:C7:50:5C:60:88:22:25:A4:5A:40:AB:36"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rimyu.bloxmaster",
+      "sha256_cert_fingerprints": [
+        "98:DA:A5:B6:17:D6:E0:6D:1F:0C:37:FC:29:F4:E4:90:AE:2E:86:43:C7:50:5C:60:88:22:25:A4:5A:40:AB:36",
+        "A4:1B:96:6F:09:18:78:7B:B3:B4:29:0B:9F:10:4E:50:77:A3:67:A0:6C:F9:16:77:47:EB:3B:55:60:9E:52:9C"
+      ]
+    }
+  }
+]
