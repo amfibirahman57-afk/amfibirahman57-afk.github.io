@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Blox Master: Kristal Diyarı",
+  "short_name": "Blox Master",
+  "description": "Blokları yerleştir, satırları patlat, kahraman Nova ile altı büyülü dünyada canavarları yen! Klasik, Zaman Yarışı, Düşen Bloklar ve Fotoğrafı Aç modlarıyla internetsiz oynanan blok bulmaca macerası.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2a0d6b",
+  "theme_color": "#2a0d6b",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": ["games", "puzzle", "entertainment"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "ekran/1.jpg", "sizes": "540x960", "type": "image/jpeg", "form_factor": "narrow", "label": "Ana menü"},
+    {"src": "ekran/2.jpg", "sizes": "540x960", "type": "image/jpeg", "form_factor": "narrow", "label": "Canavar savaşı"},
+    {"src": "ekran/3.jpg", "sizes": "540x960", "type": "image/jpeg", "form_factor": "narrow", "label": "Hikâye"},
+    {"src": "ekran/4.jpg", "sizes": "540x960", "type": "image/jpeg", "form_factor": "narrow", "label": "Fotoğrafı Aç"}
+  ]
+}
